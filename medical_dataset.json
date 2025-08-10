@@ -1,0 +1,248 @@
+[
+  {
+    "disease": "Gripe",
+    "symptoms": ["fiebre", "tos", "dolor de cabeza", "dolor muscular"],
+    "treatment": "Paracetamol, descanso, hidratación, antivirales si grave.",
+    "severity": "moderate",
+    "specialist": "Médico general"
+  },
+  {
+    "disease": "Alergia",
+    "symptoms": ["estornudos", "picazón en ojos", "congestión nasal", "lagrimeo"],
+    "treatment": "Antihistamínicos, evitar alérgenos.",
+    "severity": "mild",
+    "specialist": "Alergólogo"
+  }
+    ,
+    {
+        "disease": "Diabetes",
+        "symptoms": ["sed excesiva", "aumento de la micción", "fatiga", "visión borrosa"],
+        "treatment": "Insulina, dieta controlada, ejercicio regular.",
+        "severity": "chronic",
+        "specialist": "Endocrinólogo"
+    },
+    {
+        "disease": "Hipertensión",
+        "symptoms": ["dolor de cabeza", "mareos", "palpitaciones", "fatiga"],
+        "treatment": "Medicamentos antihipertensivos, dieta baja en sodio, ejercicio.",
+        "severity": "chronic",
+        "specialist": "Cardiólogo"
+    },
+    {
+        "disease": "Asma",
+        "symptoms": ["dificultad para respirar", "silbidos al respirar", "tos persistente"],
+        "treatment": "Broncodilatadores, corticosteroides inhalados, evitar desencadenantes.",
+        "severity": "chronic",
+        "specialist": "Neumólogo"
+    },
+    {
+        "disease": "Artritis",
+        "symptoms": ["dolor en las articulaciones", "hinchazón", "rigidez matutina"],
+        "treatment": "Antiinflamatorios, fisioterapia, ejercicio moderado.",
+        "severity": "chronic",
+        "specialist": "Reumatólogo"
+    },
+    {
+        "disease": "Cáncer",
+        "symptoms": ["pérdida de peso inexplicada", "fatiga extrema", "dolor persistente"],
+        "treatment": "Quimioterapia, radioterapia, cirugía según el tipo y estadio.",
+        "severity": "severe",
+        "specialist": "Oncólogo"
+    },
+    {
+        "disease": "Enfermedad cardíaca",
+        "symptoms": ["dolor en el pecho", "falta de aliento", "palpitaciones"],
+        "treatment": "Medicamentos, cambios en el estilo de vida, cirugía si es necesario.",
+        "severity": "severe",
+        "specialist": "Cardiólogo"
+    },
+    {
+        "disease": "Enfermedad renal crónica",
+        "symptoms": ["hinchazón en piernas", "fatiga", "náuseas"],
+        "treatment": "Control de la presión arterial, dieta baja en proteínas, diálisis si es necesario.",
+        "severity": "chronic",
+        "specialist": "Nefrólogo"
+    },
+    {
+        "disease": "Enfermedad hepática",
+        "symptoms": ["ictericia", "dolor abdominal", "fatiga"],
+        "treatment": "Medicamentos, dieta baja en grasas, evitar alcohol.",
+        "severity": "chronic",
+        "specialist": "Hepatólogo"
+    },
+    {
+        "disease": "Enfermedad pulmonar obstructiva crónica (EPOC)",
+        "symptoms": ["tos crónica", "falta de aliento", "producción de esputo"],
+        "treatment": "Broncodilatadores, corticosteroides inhalados, oxigenoterapia.",
+        "severity": "chronic",
+        "specialist": "Neumólogo"
+    },
+    {
+        "disease": "Enfermedad de Alzheimer",
+        "symptoms": ["pérdida de memoria", "confusión", "cambios de humor"],
+        "treatment": "Medicamentos para mejorar la memoria, terapia ocupacional.",
+        "severity": "chronic",
+        "specialist": "Neurólogo"
+    },
+    {
+        "disease": "Esclerosis múltiple",
+        "symptoms": ["fatiga", "problemas de visión", "dificultad para caminar"],
+        "treatment": "Medicamentos inmunomoduladores, fisioterapia.",
+        "severity": "chronic",
+        "specialist": "Neurólogo"
+    },
+    {
+        "disease": "Enfermedad de Parkinson",
+        "symptoms": ["temblores", "rigidez muscular", "problemas de equilibrio"],
+        "treatment": "Medicamentos dopaminérgicos, terapia física.",
+        "severity": "chronic",
+        "specialist": "Neurólogo"
+    },
+    {
+        "disease": "Trastorno de ansiedad",
+        "symptoms": ["nerviosismo", "inquietud", "dificultad para concentrarse"],
+        "treatment": "Terapia cognitivo-conductual, medicamentos ansiolíticos.",
+        "severity": "mild",
+        "specialist": "Psiquiatra"
+    },
+    {
+        "disease": "Depresión",
+        "symptoms": ["tristeza persistente", "pérdida de interés", "fatiga"],
+        "treatment": "Antidepresivos, terapia psicológica.",
+        "severity": "moderate",
+        "specialist": "Psiquiatra"
+    },
+    {
+        "disease": "Trastorno obsesivo-compulsivo (TOC)",
+        "symptoms": ["pensamientos intrusivos", "comportamientos repetitivos", "ansiedad"],
+        "treatment": "Terapia cognitivo-conductual, medicamentos ISRS.",
+        "severity": "moderate",
+        "specialist": "Psiquiatra"
+    },
+    {
+        "disease": "Esquizofrenia",
+        "symptoms": ["alucinaciones", "delirios", "trastornos del pensamiento"],
+        "treatment": "Antipsicóticos, terapia de apoyo.",
+        "severity": "severe",
+        "specialist": "Psiquiatra"
+    },
+    {
+        "disease": "Trastorno por déficit de atención e hiperactividad (TDAH)",
+        "symptoms": ["dificultad para concentrarse", "impulsividad", "hiperactividad"],
+        "treatment": "Medicamentos estimulantes, terapia conductual.",
+        "severity": "mild",
+        "specialist": "Psiquiatra"
+    },
+    {
+        "disease": "Trastorno de la alimentación",
+        "symptoms": ["pérdida de peso extrema", "preocupación por la imagen corporal", "comportamientos alimentarios inusuales"],
+        "treatment": "Terapia nutricional, terapia psicológica.",
+        "severity": "severe",
+        "specialist": "Psiquiatra"
+    },
+    {
+        "disease": "Trastorno del sueño",
+        "symptoms": ["insomnio", "somnolencia diurna", "apnea del sueño"],
+        "treatment": "Higiene del sueño, medicamentos para dormir, terapia cognitivo-conductual.",
+        "severity": "mild",
+        "specialist": "Neurólogo"
+    },
+    {
+        "disease": "Enfermedad celíaca",
+        "symptoms": ["diarrea crónica", "dolor abdominal", "pérdida de peso"],
+        "treatment": "Dieta estricta sin gluten, suplementos nutricionales.",
+        "severity": "chronic",
+        "specialist": "Gastroenterólogo"
+    },
+    {
+        "disease": "Enfermedad inflamatoria intestinal (EII)",
+        "symptoms": ["diarrea", "dolor abdominal", "sangrado rectal"],
+        "treatment": "Medicamentos antiinflamatorios, dieta específica, cirugía si es necesario.",
+        "severity": "chronic",
+        "specialist": "Gastroenterólogo"
+    },
+    {
+        "disease": "Hepatitis",
+        "symptoms": ["ictericia", "fatiga", "dolor abdominal"],
+        "treatment": "Medicamentos antivirales, dieta saludable, evitar alcohol.",
+        "severity": "chronic",
+        "specialist": "Hepatólogo"
+    },
+    {
+        "disease": "Infección del tracto urinario (ITU)",
+        "symptoms": ["dolor al orinar", "frecuencia urinaria aumentada", "dolor en la parte baja del abdomen"],
+        "treatment": "Antibióticos, aumento de la ingesta de líquidos.",
+        "severity": "mild",
+        "specialist": "Urólogo"
+    },
+    {
+        "disease": "Cistitis",
+        "symptoms": ["dolor en la vejiga", "urgencia urinaria", "orina turbia"],
+        "treatment": "Antibióticos, analgésicos, aumento de líquidos.",
+        "severity": "mild",
+        "specialist": "Urólogo"
+    },
+    {
+        "disease": "Gastritis",
+        "symptoms": ["dolor abdominal", "náuseas", "indigestión"],
+        "treatment": "Medicamentos antiácidos, dieta blanda, evitar irritantes.",
+        "severity": "mild",
+        "specialist": "Gastroenterólogo"
+    },
+    {
+        "disease": "Úlcera péptica",
+        "symptoms": ["dolor abdominal", "náuseas", "indigestión"],
+        "treatment": "Medicamentos antiácidos, antibióticos si es por H. pylori, dieta blanda.",
+        "severity": "moderate",
+        "specialist": "Gastroenterólogo"
+    },
+    {
+        "disease": "Enfermedad de Crohn",
+        "symptoms": ["diarrea crónica", "dolor abdominal", "pérdida de peso"],
+        "treatment": "Medicamentos antiinflamatorios, dieta específica, cirugía si es necesario.",
+        "severity": "chronic",
+        "specialist": "Gastroenterólogo"
+    },
+    {
+        "disease": "Colitis ulcerosa",
+        "symptoms": ["diarrea con sangre", "dolor abdominal", "fatiga"],
+        "treatment": "Medicamentos antiinflamatorios, dieta específica, cirugía si es necesario.",
+        "severity": "chronic",
+        "specialist": "Gastroenterólogo"
+    },
+    {
+        "disease": "Hemorroides",
+        "symptoms": ["dolor anal", "sangrado rectal", "picazón"],
+        "treatment": "Baños de asiento, cremas tópicas, cirugía si es grave.",
+        "severity": "mild",
+        "specialist": "Proctólogo"
+    },
+    {
+        "disease": "Varices",
+        "symptoms": ["hinchazón en las piernas", "dolor o pesadez", "cambios en la piel"],
+        "treatment": "Medias de compresión, cambios en el estilo de vida, cirugía si es necesario.",
+        "severity": "mild",
+        "specialist": "Angiólogo"
+    },
+    {
+        "disease": "Gota",
+        "symptoms": ["dolor intenso en las articulaciones", "hinchazón", "enrojecimiento"],
+        "treatment": "Medicamentos antiinflamatorios, cambios en la dieta, hidratación.",
+        "severity": "moderate",
+        "specialist": "Reumatólogo"
+    },
+    {
+        "disease": "Lupus",
+        "symptoms": ["erupción cutánea", "dolor en las articulaciones", "fatiga"],
+        "treatment": "Medicamentos inmunosupresores, antiinflamatorios, terapia física.",
+        "severity": "chronic",
+        "specialist": "Reumatólogo"
+    },
+    {
+        "disease": "Esclerosis sistémica",
+        "symptoms": ["endurecimiento de la piel", "dolor articular", "problemas respiratorios"],
+        "treatment": "Medicamentos inmunosupresores, terapia física, cuidados de la piel.",
+        "severity": "chronic",
+        "specialist": "Reumatólogo"
+    }
+]
